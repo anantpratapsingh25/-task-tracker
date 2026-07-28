@@ -191,9 +191,10 @@ Base URL: `/api`
 | Deployment | Vercel (FE) + Render (BE) + MongoDB Atlas (DB) |
 
 SCREENSHOTS:
-<img width="853" height="616" alt="{BA8A9015-7399-432C-925D-7DB072E2C992}" src="https://github.com/user-attachments/assets/03e578c4-300b-44d2-9e15-53b7b89a05de" />
+<div><img width="853" height="616" alt="{BA8A9015-7399-432C-925D-7DB072E2C992}" src="https://github.com/user-attachments/assets/03e578c4-300b-44d2-9e15-53b7b89a05de" /></div>
 
-<img width="796" height="621" alt="{18F1C60F-0423-4F51-8916-7795FED4B883}" src="https://github.com/user-attachments/assets/606542d0-aafd-4760-b95c-cdbfe1a03f41" />
+
+<div><img width="796" height="621" alt="{18F1C60F-0423-4F51-8916-7795FED4B883}" src="https://github.com/user-attachments/assets/606542d0-aafd-4760-b95c-cdbfe1a03f41" /></div>
 
 
 ---
